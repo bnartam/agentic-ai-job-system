@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+crewai
+langchain
+redis
+psycopg2-binary
+python-dotenv
+openai
